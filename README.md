@@ -2,3 +2,5 @@
 dự án đầu tiên cuả bình
 
 bình đẹp trai số 1 thế giới
+
+đẳng cấp GPA 4.0
